@@ -25,7 +25,7 @@ A Warehouse Inventory and Delivery Dispatch Management System developed using C+
 A Python-based project for restaurant operations, billing, and management.
 
 ### 3. Quiz Management System
-My BCA Final Year Project.
+This project provides an interactive platform to manage quizzes, questions, and student participation, making the quiz process simple and organized using php and sql.
 
 *Explore my repositories to see my project code and documentation.*
 
