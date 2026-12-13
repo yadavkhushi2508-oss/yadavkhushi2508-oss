@@ -41,8 +41,8 @@ This project provides an interactive platform to manage quizzes, questions, and 
 - Junior IT Roles
 
 ## 🤝 Connect With Me
-- LinkedIn: 
-- Email: 
+- LinkedIn: https://www.linkedin.com/in/yadav-khushi-4669a0371
+
 
 
 ---
