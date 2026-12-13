@@ -1,16 +1,50 @@
-## Hi there 👋
+# Hi, I'm Khushi 👋
 
-<!--
-**yadavkhushi2508-oss/yadavkhushi2508-oss** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### MCA Student | Aspiring Data Analyst 
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm currently pursuing my Master of Computer Applications (MCA). I am interested in Data Analytics. I enjoy learning new technologies and building practical projects.
+
+## 🎓 Education
+- Master of Computer Applications (MCA) – Pursuing
+- Bachelor of Computer Applications (BCA)
+
+## 💻 Technical Skills
+- **Programming:** Python, C++
+- **Database:** SQL – Learning
+- **Data & Office Tools:** Microsoft Excel, Microsoft Word
+- **Development Tools:** Git, GitHub, VS Code
+
+## 🚀 Projects
+
+### 1. QuickMove Logistics
+A Warehouse Inventory and Delivery Dispatch Management System developed using C++.
+
+### 2. Restaurant Management System
+A Python-based project for restaurant operations, billing, and management.
+
+### 3. Quiz Management System
+My BCA Final Year Project.
+
+*Explore my repositories to see my project code and documentation.*
+
+## 🌱 Currently Learning
+- Python Programming
+- SQL and Database Management
+- Data Analytics
+- Data Structures and Algorithms
+
+## 🎯 Career Interests
+- Data Analyst
+- MIS Executive
+- Junior IT Roles
+
+## 🤝 Connect With Me
+- LinkedIn: 
+- Email: 
+
+
+---
+
+⭐ Thank you for visiting my GitHub profile!
